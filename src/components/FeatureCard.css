@@ -1,0 +1,9 @@
+.feature-card {
+  transition: transform 0.18s ease, box-shadow 0.22s ease, border-color 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  border-color: #bfdbfe;
+  box-shadow: 0 18px 30px rgba(30, 64, 175, 0.12);
+}

@@ -1,0 +1,217 @@
+/* ===== PAGE ===== */
+.dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.dashboard-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+/* ===== STAT CARDS ===== */
+.stat-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .stat-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.stat-card {
+  background: #ffffff;
+  border-radius: 0.875rem;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.07);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-card-label {
+  font-size: 0.8125rem;
+  color: #64748b;
+  margin: 0 0 0.3rem;
+}
+
+.stat-card-value {
+  font-size: 1.625rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.stat-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 0.625rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-card-icon--blue   { background: #3b82f6; }
+.stat-card-icon--yellow { background: #eab308; }
+.stat-card-icon--green  { background: #22c55e; }
+
+/* ===== UPLOAD BANNER ===== */
+.upload-banner {
+  background: linear-gradient(135deg, #3b82f6 0%, #7c3aed 100%);
+  border-radius: 0.875rem;
+  padding: 1.5rem 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 16px rgba(59, 130, 246, 0.30);
+}
+
+.upload-banner-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.25rem;
+}
+
+.upload-banner-subtitle {
+  font-size: 0.875rem;
+  color: #bfdbfe;
+  margin: 0;
+}
+
+.upload-banner-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #ffffff;
+  color: #2563eb;
+  padding: 0.65rem 1.4rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.upload-banner-btn:hover { background: #f1f5f9; }
+.upload-banner-btn:active { transform: scale(0.97); }
+
+/* ===== RECENT CARD ===== */
+.recent-card {
+  background: #ffffff;
+  border-radius: 0.875rem;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+}
+
+.recent-card-header {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.recent-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.recent-card-body {
+  padding: 1.5rem;
+}
+
+/* Empty states */
+.recent-empty-block {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.recent-empty {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin: 0 0 0.5rem;
+}
+
+.recent-start-link {
+  color: #2563eb;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.recent-start-link:hover { text-decoration: underline; }
+
+/* List */
+.recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.recent-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1rem;
+  border: 1px solid #f1f5f9;
+  border-radius: 0.625rem;
+  transition: background 0.15s;
+}
+
+.recent-row:hover { background: #f8fafc; }
+
+.recent-row-left {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.recent-thumb {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 0.4rem;
+  background: #f1f5f9;
+  flex-shrink: 0;
+}
+
+.recent-date {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #1e293b;
+  margin: 0 0 0.2rem;
+}
+
+.recent-defauts {
+  font-size: 0.8125rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.recent-arrow {
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  transition: color 0.2s;
+  flex-shrink: 0;
+}
+
+.recent-arrow:hover { color: #1d4ed8; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .upload-banner { flex-direction: column; align-items: flex-start; }
+  .upload-banner-btn { width: 100%; justify-content: center; }
+  .recent-thumb { width: 44px; height: 44px; }
+}

@@ -1,0 +1,22 @@
+.app-header {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.header-search-chip {
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.header-search-chip:hover {
+  border-color: #cbd5e1;
+  background-color: #fff;
+}
+
+.header-icon-btn {
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.header-icon-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+}

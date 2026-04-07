@@ -1,0 +1,18 @@
+.users-table-row {
+  transition: background-color 0.2s ease;
+}
+
+.users-modal {
+  animation: usersModalIn 0.18s ease-out;
+}
+
+@keyframes usersModalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

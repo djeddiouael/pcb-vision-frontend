@@ -1,0 +1,22 @@
+.sidebar-panel {
+  background: linear-gradient(180deg, #0f172a 0%, #111827 100%);
+}
+
+.sidebar-nav-link {
+  position: relative;
+}
+
+.sidebar-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 5px;
+  height: 1px;
+  background: transparent;
+  transition: background-color 0.2s ease;
+}
+
+.sidebar-nav-link:hover::after {
+  background: rgba(148, 163, 184, 0.35);
+}

@@ -1,0 +1,7 @@
+.loading-state {
+  transition: box-shadow 0.2s ease;
+}
+
+.loading-state:hover {
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}

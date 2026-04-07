@@ -1,0 +1,8 @@
+.system-service-card {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.system-service-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
